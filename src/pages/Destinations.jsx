@@ -15,7 +15,13 @@ const places = [
   { name: "Maldives", country: "Maldives", rating: 4.9, price: "₹55,000",
     image: "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=800" },
   { name: "Switzerland", country: "Switzerland", rating: 4.9, price: "₹65,000",
-    image: "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=800" }
+    image: "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=800" },
+  { name: "Europe", country: "Europe", rating: 4.9, price: "₹75,000",
+    image: "https://i.natgeofe.com/n/075e4f53-f271-4f7a-855a-5eccdba43587/01_Europe_16x9.jpg?w=1200" },
+  { name: "Edinburgh", country: "UK", rating: 4.9, price: "₹95,000",
+    image: "https://www.myirelandtour.com/images/ap/britain/scotland/edinburgh/edinburgh-city/edinburgh-city-001,hero/edinburgh-city-001,ar_1.0,w_720,h_720,.jpg" },
+  { name: "New York", country: "USA", rating: 4.9, price: "₹99,000",
+    image: "https://images.unsplash.com/photo-1541336032412-2048a678540d?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" },
 ];
 
 export default function Destinations() {
